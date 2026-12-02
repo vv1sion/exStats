@@ -1,0 +1,35 @@
+storage:
+  type: sqlite
+  file: data.db
+  mariadb:
+    host: localhost
+    port: 3306
+    database: exstats
+    user: root
+    password: ''
+
+autosave-interval-seconds: 10
+
+top-size: 10
+
+anti-farm:
+  same-victim-cooldown-seconds: 30
+
+discord:
+  enabled: false
+  webhook-url: ''
+  milestones: [ 10, 25, 50, 100 ]
+  color: 15844367
+  title: 'Killstreak record!'
+  description: '**{player}** is on a **{streak}** killstreak!'
+  thumbnail-url: 'https://mc-heads.net/avatar/{uuid}'
+
+gui:
+  open-sound: block.ender_chest.open
+  click-sound: ui.button.click
+
+sounds:
+  kill: entity.experience_orb.pickup
+  killstreak: ui.toast.challenge_complete
+  killstreak-interval: 5
+  reload: block.note_block.pling

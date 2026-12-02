@@ -1,0 +1,37 @@
+name: exStats
+version: '${version}'
+description: Kill, death and killstreak statistics with PlaceholderAPI support and Discord milestones.
+
+main: github.io.vv1sion.exStats.ExStats
+api-version: '1.21'
+folia-supported: true
+load: POSTWORLD
+website: github.com/vv1sion
+
+authors: [ vv1sion ]
+
+softdepend: [ PlaceholderAPI, floodgate ]
+
+commands:
+  stats:
+    aliases: [ exstats ]
+    description: Show player statistics.
+    usage: /stats [player]
+    permission: exstats.use
+  statstop:
+    aliases: [ topstats ]
+    description: Show the top list.
+    usage: /statstop [kills|deaths|killstreak|kd]
+    permission: exstats.use
+  statsreload:
+    description: Reload config and language files.
+    usage: /statsreload
+    permission: exstats.reload
+
+permissions:
+  exstats.use:
+    description: Allows viewing statistics and top lists.
+    default: true
+  exstats.reload:
+    description: Allows reloading the configuration.
+    default: op

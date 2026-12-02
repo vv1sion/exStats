@@ -1,0 +1,98 @@
+prefix: '&8[&6exStats&8]&r '
+
+stats:
+  lines:
+    - '<prefix>&7Stats of &e<player>&7:'
+    - ' &7Kills: &a<kills>'
+    - ' &7Deaths: &c<deaths>'
+    - ' &7K/D: &e<kd>'
+    - ' &7Killstreak: &6<killstreak>'
+
+top:
+  header: '<prefix>&7Top &e<limit> &7by &e<category>&7:'
+  entry: ' &8#<rank> &f<player> &8- &e<value>'
+  empty: '<prefix>&7No stats recorded yet.'
+
+error:
+  player-only: '<prefix>&cOnly players can view their own stats.'
+  unknown-player: '<prefix>&cUnknown player: &e<player>'
+  unknown-category: '<prefix>&cUnknown category. Available: &e<categories>'
+  load-failed: '<prefix>&cFailed to load stats, check the console.'
+  stats-unavailable: '<prefix>&cYour stats could not be loaded and are not tracked this session.'
+
+gui:
+  stats:
+    title: '&8Stats of &0<player>'
+    head:
+      name: '&e<player>'
+      lore:
+        - '&7Combat statistics'
+    kills:
+      name: '&aKills'
+      lore:
+        - '&7Total kills: &f<kills>'
+    deaths:
+      name: '&cDeaths'
+      lore:
+        - '&7Total deaths: &f<deaths>'
+    kd:
+      name: '&eK/D ratio'
+      lore:
+        - '&7Current ratio: &f<kd>'
+    killstreak:
+      name: '&6Killstreak'
+      lore:
+        - '&7Current streak: &f<killstreak>'
+    top:
+      name: '&bTop lists'
+      lore:
+        - '&7Click to view the leaderboards.'
+  top:
+    title: '&8Top &0<category>'
+    selected: '&a&lSelected'
+    back:
+      name: '&cBack'
+      lore:
+        - '&7Return to your stats.'
+    entry:
+      name: '&e#<rank> &f<player>'
+      lore:
+        - '&7<category>: &f<value>'
+        - ''
+        - '&7Kills: &a<kills> &8| &7Deaths: &c<deaths>'
+        - '&7K/D: &e<kd> &8| &7Streak: &6<killstreak>'
+    category:
+      kills:
+        name: '&aTop kills'
+        lore:
+          - '&7Sort by total kills.'
+      deaths:
+        name: '&cTop deaths'
+        lore:
+          - '&7Sort by total deaths.'
+      killstreak:
+        name: '&6Top killstreak'
+        lore:
+          - '&7Sort by current killstreak.'
+      kd:
+        name: '&eTop K/D'
+        lore:
+          - '&7Sort by K/D ratio.'
+
+form:
+  stats:
+    title: '&6&lStats of <player>'
+    lines:
+      - '&7Kills: &a<kills>'
+      - '&7Deaths: &c<deaths>'
+      - '&7K/D: &e<kd>'
+      - '&7Killstreak: &6<killstreak>'
+    top: '&bTop lists'
+  top:
+    title: '&6&lTop <category>'
+    entry: '&8#<rank> &f<player> &8- &e<value>'
+    empty: '&7No stats recorded yet.'
+    back: '&cBack'
+
+reload:
+  done: '<prefix>&aConfig and language reloaded. Storage changes need a restart.'
